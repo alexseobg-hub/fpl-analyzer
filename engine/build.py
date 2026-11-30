@@ -338,12 +338,45 @@ def rating(my, best):
 
 
 
+def find_player(ref, squad=None):
+    if isinstance(ref, int) or str(ref).isdigit():
+        return int(ref)
+    hits = [e["id"] for e in bs["elements"] if e["web_name"].lower() == str(ref).lower()]
+    if squad is not None and len(hits) > 1:
+        hits = [h for h in hits if h in squad]
+    if len(hits) != 1:
+        print("PENDING: cannot resolve player", ref, hits, file=sys.stderr)
+        return None
+    return hits[0]
+
+
+def apply_pending(ME, squad, bank, ft):
+    """Transfers made in the app after the last deadline are hidden by the public API until the
+    next deadline. config.json -> teams[].pending: [{"gw": 13, "out": "Gomez", "in": "Wirtz"}].
+    Applied only while that gw is still upcoming; ignored automatically once it has started."""
+    team = next((t for t in CFG["teams"] if t["id"] == ME), {})
+    squad = list(squad)
+    for mv in team.get("pending", []):
+        if mv.get("gw") != next_ev:
+            continue
+        o, i = find_player(mv["out"], squad), find_player(mv["in"])
+        if o not in squad or i is None or i in squad:
+            print("PENDING: skipped", mv, file=sys.stderr)
+            continue
+        squad[squad.index(o)] = i
+        bank = round(bank + (els[o]["now_cost"] - els[i]["now_cost"]) / 10, 1)
+        ft = max(ft - 1, 0)
+        print("PENDING: applied", els[o]["web_name"], "->", els[i]["web_name"], "for", ME)
+    return squad, bank, ft
+
+
 def build_team(ME, league_ids, main):
     ent, picks, hist = entry_bundle(ME)
     squad = [p["element"] for p in picks["picks"]]
     eh = picks["entry_history"]
     bank = eh["bank"] / 10
     ft = free_transfers(hist)
+    squad, bank, ft = apply_pending(ME, squad, bank, ft)
     base_val = squad_value(squad)
 
     plan = []
