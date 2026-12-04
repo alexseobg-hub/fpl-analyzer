@@ -1,1 +1,39 @@
-{"generated": "2026-12-03T19:49:47Z", "gw": 14, "summary": "Дедлайнът за GW14 е в събота, 5 декември, в 13:00 българско време. Търсенето не откри свежи новини за контузии за твоите играчи, а във FPL никой от отбора няма флаг, затова следваме модела. Имаш 2 свободни трансфера и 1.2 м в банката – моделът предлага Palmer → Gibbs-White и Diop → Hill за около +14.1 точки за 6 кръга. Calafiori е близо до поевтиняване, така че ако го продаваш вместо Diop, направи го преди нощната промяна. Капитан остава Haaland, а лидерството в EGT Digital изглежда стабилно.", "actions": ["Използвай двата безплатни трансфера: Palmer → Gibbs-White и Diop → Hill (около +14.1 за 6 кръга).", "Алтернатива: Calafiori → Hill (+7.7) вместо Diop → Hill, ако искаш да избегнеш поевтиняването на Calafiori.", "Капитан Haaland (5.9 xP), вицекапитан Tavernier (5.5 xP).", "Wildcard и Free Hit изгарят след GW19 – планирай кога да ги използваш в следващите 6 кръга."], "rating_comment": "Оценки 72 за кръга и 73 за перспективата – силна полузащита (Tavernier, Manzambi, Wirtz, Groß) плюс Haaland. Точки губиш основно от Palmer на пейката за 9.6 м и от слабите защитници Calafiori и Diop.", "players": []}
+{
+ "generated": "2026-12-04T19:50:16Z",
+ "gw": 14,
+ "summary": "Дедлайнът за GW14 е в събота, 5 декември, в 13:00 българско време. Имаш 2 свободни трансфера и 1.2 млн. в банката. Моделът препоръчва Palmer → Gibbs-White и Diop → Hill за около +13.5 точки в следващите 6 кръга. Внимавай с Tavernier: в сряда е бил резерва заради болест, а Groß е близо до наказание. Капитан е Холанд, а Wildcard и Free Hit изгарят след GW19.",
+ "actions": [
+  "Използвай двата свободни трансфера: Palmer → Gibbs-White и Diop → Hill (без хит).",
+  "Капитан Haaland, вицекапитан Tavernier само ако се потвърди, че е здрав, иначе Muharemović.",
+  "Следи новините за Tavernier преди дедлайна и при съмнение го смени с Calvert-Lewin в групата.",
+  "Планирай Wildcard и Free Hit до GW19, иначе изгарят."
+ ],
+ "rating_comment": "Оценките 73 и 74 са силни заради Haaland, Bournemouth блока и солидната защита. Губиш най-много от Palmer на пейката (9.6 млн.) и слабите Diop и Calafiori.",
+ "players": [
+  {
+   "name": "Tavernier",
+   "note": "В сряда е бил резерва, вероятно заради болест. Освен това е близо до наказание за картони.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-gameweek-14-team-news-thursdays-live-injury-updates"
+  },
+  {
+   "name": "Haaland",
+   "note": "Треньорът казва, че е в добра форма въпреки голямото натоварване.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
+  },
+  {
+   "name": "Groß",
+   "note": "Близо е до наказание за натрупани жълти картони.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
+  },
+  {
+   "name": "Hill",
+   "note": "Не е контузен, но треньорът се притеснява от натоварването му.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-gameweek-14-team-news-thursdays-live-injury-updates"
+  },
+  {
+   "name": "Palmer",
+   "note": "Няма нова информация за здравето му, но интересът към него спада. Добър кандидат за продажба.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
+  }
+ ]
+}
