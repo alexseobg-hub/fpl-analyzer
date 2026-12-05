@@ -1,39 +1,13 @@
 {
- "generated": "2026-12-04T19:50:16Z",
- "gw": 14,
- "summary": "Дедлайнът за GW14 е в събота, 5 декември, в 13:00 българско време. Имаш 2 свободни трансфера и 1.2 млн. в банката. Моделът препоръчва Palmer → Gibbs-White и Diop → Hill за около +13.5 точки в следващите 6 кръга. Внимавай с Tavernier: в сряда е бил резерва заради болест, а Groß е близо до наказание. Капитан е Холанд, а Wildcard и Free Hit изгарят след GW19.",
+ "generated": "2026-12-05T19:48:59Z",
+ "gw": 15,
+ "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. Търсенето не откри свежи новини за контузии на твоите играчи, а и в данните на FPL никой от тях няма флаг. Имаш 2 свободни трансфера и 1.2 в банката. Моделът предлага Barnes → Gibbs-White и Wirtz → Groß за около +10.3 точки за 6 кръга. Внимавай с Wildcard: ако не го изиграеш до GW19, изгаря. Капитан да е B.Fernandes.",
  "actions": [
-  "Използвай двата свободни трансфера: Palmer → Gibbs-White и Diop → Hill (без хит).",
-  "Капитан Haaland, вицекапитан Tavernier само ако се потвърди, че е здрав, иначе Muharemović.",
-  "Следи новините за Tavernier преди дедлайна и при съмнение го смени с Calvert-Lewin в групата.",
-  "Планирай Wildcard и Free Hit до GW19, иначе изгарят."
+  "Използвай двата свободни трансфера: Barnes → Gibbs-White и Wirtz → Groß (около +10.3 за 6 кръга).",
+  "Ако ще продаваш Thomas, направи го преди нощната промяна, защото е близо до поевтиняване.",
+  "Капитан B.Fernandes, вицекапитан Haaland. De Cuyper (5.1 xP) е добра алтернатива.",
+  "Планирай Wildcard в оставащите 5 кръга до GW19, за да не изгори."
  ],
- "rating_comment": "Оценките 73 и 74 са силни заради Haaland, Bournemouth блока и солидната защита. Губиш най-много от Palmer на пейката (9.6 млн.) и слабите Diop и Calafiori.",
- "players": [
-  {
-   "name": "Tavernier",
-   "note": "В сряда е бил резерва, вероятно заради болест. Освен това е близо до наказание за картони.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-gameweek-14-team-news-thursdays-live-injury-updates"
-  },
-  {
-   "name": "Haaland",
-   "note": "Треньорът казва, че е в добра форма въпреки голямото натоварване.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
-  },
-  {
-   "name": "Groß",
-   "note": "Близо е до наказание за натрупани жълти картони.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
-  },
-  {
-   "name": "Hill",
-   "note": "Не е контузен, но треньорът се притеснява от натоварването му.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-gameweek-14-team-news-thursdays-live-injury-updates"
-  },
-  {
-   "name": "Palmer",
-   "note": "Няма нова информация за здравето му, но интересът към него спада. Добър кандидат за продажба.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
-  }
- ]
+ "rating_comment": "Оценките са високи: 78 за кръга и 83 за перспективата (56.4 срещу 61.8 xP за кръга), с водачество в EGT Digital. Губиш точки основно от Barnes и Hall, които изостават от целите като Groß, Gibbs-White и Murillo.",
+ "players": []
 }
