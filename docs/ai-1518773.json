@@ -1,13 +1,29 @@
 {
- "generated": "2026-12-05T19:48:59Z",
+ "generated": "2026-12-06T19:49:03Z",
  "gw": 15,
- "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. Търсенето не откри свежи новини за контузии на твоите играчи, а и в данните на FPL никой от тях няма флаг. Имаш 2 свободни трансфера и 1.2 в банката. Моделът предлага Barnes → Gibbs-White и Wirtz → Groß за около +10.3 точки за 6 кръга. Внимавай с Wildcard: ако не го изиграеш до GW19, изгаря. Капитан да е B.Fernandes.",
+ "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. Не открих нови контузии за твоите играчи, отборът ти е в силна форма и водиш в EGT Digital. Имаш 2 безплатни трансфера и 1.2 млн. в банката: моделът съветва Wirtz → Gibbs-White и Calvert-Lewin → Barry (около +7.5 точки за 6 кръга). Gibbs-White е близо до поскъпване, така че го вземи преди нощната промяна. Не забравяй, че Wildcard изгаря след GW19.",
  "actions": [
-  "Използвай двата свободни трансфера: Barnes → Gibbs-White и Wirtz → Groß (около +10.3 за 6 кръга).",
-  "Ако ще продаваш Thomas, направи го преди нощната промяна, защото е близо до поевтиняване.",
-  "Капитан B.Fernandes, вицекапитан Haaland. De Cuyper (5.1 xP) е добра алтернатива.",
-  "Планирай Wildcard в оставащите 5 кръга до GW19, за да не изгори."
+  "Wirtz → Gibbs-White още днес, преди да поскъпне",
+  "Calvert-Lewin → Barry с втория трансфер",
+  "Капитан: Haaland, вицекапитан: B.Fernandes",
+  "Планирай кога да изиграеш Wildcard до GW19, иначе изгаря"
  ],
- "rating_comment": "Оценките са високи: 78 за кръга и 83 за перспективата (56.4 срещу 61.8 xP за кръга), с водачество в EGT Digital. Губиш точки основно от Barnes и Hall, които изостават от целите като Groß, Gibbs-White и Murillo.",
- "players": []
+ "rating_comment": "82/100 за кръга и 85 за следващите 5: силна защита (De Cuyper, Hall, Silva), Haaland и евтини точки от Rudoni. Губиш малко от Wirtz и Calvert-Lewin, които са най-лесните ъпгрейди.",
+ "players": [
+  {
+   "name": "B.Fernandes",
+   "note": "Вкара два гола в края на ноември и е във форма, без съобщения за проблеми.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/11/26/fpl-notes-bruno-brace-munoz-injury-isak-wirtz-in-a-good-place?hc_page=-1"
+  },
+  {
+   "name": "Wirtz",
+   "note": "Според FPL Scout е в добро състояние, но моделът вижда по-добра стойност в Gibbs-White.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/11/26/fpl-notes-bruno-brace-munoz-injury-isak-wirtz-in-a-good-place?hc_page=-1"
+  },
+  {
+   "name": "Barry",
+   "note": "Евертън игра срещу Вила на 2 декември, а Barry бе сочен за възможен голмайстор в мача.",
+   "url": "https://www.football365.com/match-preview/aston-villa-vs-everton-prediction-jackson-and-barry-to-score-at-villa-park"
+  }
+ ]
 }
