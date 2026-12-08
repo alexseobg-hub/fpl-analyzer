@@ -1,29 +1,35 @@
 {
- "generated": "2026-12-07T19:49:14Z",
+ "generated": "2026-12-08T19:49:44Z",
  "gw": 15,
- "summary": "Дедлайнът за GW15 е в събота, 12 декември, 15:30 българско време. FPL не показва новини за контузии при твоите играчи, а и търсенето не откри нови съмнения след GW14. Имаш 2 свободни трансфера и моделът предлага да ползваш и двата: Wirtz → Gibbs-White и Calvert-Lewin → Barry, около +7.2 точки за 6 кръга. Gibbs-White е пред поскъпване (102%), затова не отлагай този ход. Следи картоните: към 3 декември De Cuyper и Silva бяха с по четири жълти. Капитан е Haaland с 6.4 очаквани точки.",
+ "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. В данните на FPL няма отбелязани контузии в отбора ти, а пресконференциите за кръга тепърва предстоят. Имаш два свободни трансфера и моделът иска да ги ползваш: Wirtz → Gibbs-White и Calvert-Lewin → Barry, общо около +7.2 точки за 6 кръга. Гибс-Уайт влиза в добра форма, а Бари получава много големи шансове. Бруно (16 точки) и Rudoni (гол от дузпа) се отчетоха в GW14, така че ги пази. Първи си в EGT Digital 26/27, затова няма нужда от рискове: Haaland е капитан.",
  "actions": [
-  "Направи Wirtz → Gibbs-White още днес, преди нощната промяна на цените.",
-  "Използвай втория свободен трансфер за Calvert-Lewin → Barry; той може да изчака новините преди уикенда.",
+  "Трансфер 1: Wirtz → Gibbs-White (+5.0 за 6 кръга, същата цена 8.0).",
+  "Трансфер 2: Calvert-Lewin → Barry (+2.5 за 6 кръга, освобождава около 0.6 млн.).",
   "Капитан Haaland (6.4), вицекапитан B.Fernandes (5.4).",
-  "Планирай Wildcard: остават 5 кръга и изгаря, ако не го ползваш до GW19."
+  "Wildcard изгаря след GW19: остават 5 кръга, планирай го, но този кръг не е нужен.",
+  "Thomas е близо до поевтиняване (−83%); остава на пейката, освен ако не решиш да го продадеш."
  ],
- "rating_comment": "85 за кръга и 85 за напред е силна оценка: Haaland, B.Fernandes, De Cuyper и Rudoni те държат близо до оптималния отбор. Най-много се печели от смяната на Wirtz и Calvert-Lewin.",
+ "rating_comment": "85/100 и за кръга, и за напред: отборът е балансиран, с Haaland, Бруно, De Cuyper, Rudoni и Barnes като най-силни места. Малко точки губиш от Wirtz и Calvert-Lewin спрямо наличните алтернативи.",
  "players": [
   {
-   "name": "De Cuyper",
-   "note": "Взе четвъртия си жълт картон за сезона в GW13 и е на един картон от наказание. Смениха го в 70-ата минута, без данни за контузия.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-de-cuyper-nears-ban-why-tavernier-was-benched?hc_page=1"
+   "name": "B.Fernandes",
+   "note": "16 точки в GW14 срещу Ковънтри с две асистенции и пълни 90 минути. Най-високите очаквани голови участия в мача (1.07), без дузпи.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/fpl-notes-bruno-haul-mbuemo-back-in-xi-rudoni-still-on-pens"
   },
   {
-   "name": "Silva",
-   "note": "Също е с четири жълти картона (към 3 декември), но има 10 достигнати прага за дефанзивни точки.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-de-cuyper-nears-ban-why-tavernier-was-benched?hc_page=1"
+   "name": "Rudoni",
+   "note": "Вкара от дузпа срещу Юнайтед в GW14, втората му за сезона. Остава изпълнител на дузпите на Ковънтри.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/fpl-notes-bruno-haul-mbuemo-back-in-xi-rudoni-still-on-pens"
   },
   {
-   "name": "Tavernier",
-   "note": "На 2–3 декември започна от пейката, защото сутринта му е било зле. Влезе малко след 60-ата минута и треньорът Марко Розе остана доволен от него.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-de-cuyper-nears-ban-why-tavernier-was-benched?hc_page=1"
+   "name": "Gibbs-White",
+   "note": "Асистенция при 1:1 с Хъл в средата на миналата седмица – четвърто голово участие в четири поредни кръга.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton"
+  },
+  {
+   "name": "Barry",
+   "note": "Асистенция при загубата 1:2 от Вила в средата на миналата седмица, но пропусна два големи шанса. Към 3 декември водеше лигата с 8 големи шанса за 4 кръга.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton"
   }
  ]
 }
