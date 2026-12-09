@@ -1,35 +1,34 @@
 {
- "generated": "2026-12-08T19:49:44Z",
+ "generated": "2026-12-09T19:48:55Z",
  "gw": 15,
- "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. В данните на FPL няма отбелязани контузии в отбора ти, а пресконференциите за кръга тепърва предстоят. Имаш два свободни трансфера и моделът иска да ги ползваш: Wirtz → Gibbs-White и Calvert-Lewin → Barry, общо около +7.2 точки за 6 кръга. Гибс-Уайт влиза в добра форма, а Бари получава много големи шансове. Бруно (16 точки) и Rudoni (гол от дузпа) се отчетоха в GW14, така че ги пази. Първи си в EGT Digital 26/27, затова няма нужда от рискове: Haaland е капитан.",
+ "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. Отборът ти е в много добра форма (85/85) и няма нови контузии при титулярите. Имаш 2 свободни трансфера и 1.2 млн в банката: моделът препоръчва Wirtz → Gibbs-White и Calvert-Lewin → Barry. Wildcard-ът изгаря след GW19, така че планирай кога ще го ползваш. De Cuyper и Tavernier са на ръба на наказание заради картони.",
  "actions": [
-  "Трансфер 1: Wirtz → Gibbs-White (+5.0 за 6 кръга, същата цена 8.0).",
-  "Трансфер 2: Calvert-Lewin → Barry (+2.5 за 6 кръга, освобождава около 0.6 млн.).",
-  "Капитан Haaland (6.4), вицекапитан B.Fernandes (5.4).",
-  "Wildcard изгаря след GW19: остават 5 кръга, планирай го, но този кръг не е нужен.",
-  "Thomas е близо до поевтиняване (−83%); остава на пейката, освен ако не решиш да го продадеш."
+  "Използвай двата свободни трансфера: Wirtz → Gibbs-White и Calvert-Lewin → Barry (около +7.2 за 6 кръга).",
+  "Капитан: Haaland, вицекапитан: B.Fernandes.",
+  "Планирай Wildcard преди GW19, иначе изгаря.",
+  "Следи De Cuyper и Tavernier — и двамата рискуват наказание заради картони."
  ],
- "rating_comment": "85/100 и за кръга, и за напред: отборът е балансиран, с Haaland, Бруно, De Cuyper, Rudoni и Barnes като най-силни места. Малко точки губиш от Wirtz и Calvert-Lewin спрямо наличните алтернативи.",
+ "rating_comment": "Оценки 85/85: стабилна вратарска позиция с Trafford, добри защитници (De Cuyper, Hall, Silva) и Haaland отпред. Малко точки губиш от Wirtz и Calvert-Lewin спрямо най-добрите алтернативи.",
  "players": [
   {
-   "name": "B.Fernandes",
-   "note": "16 точки в GW14 срещу Ковънтри с две асистенции и пълни 90 минути. Най-високите очаквани голови участия в мача (1.07), без дузпи.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/fpl-notes-bruno-haul-mbuemo-back-in-xi-rudoni-still-on-pens"
+   "name": "Haaland",
+   "note": "Няма контузия; треньорът отбелязва, че играе много минути и натоварването му личи, но е на линия за мачовете.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
   },
   {
-   "name": "Rudoni",
-   "note": "Вкара от дузпа срещу Юнайтед в GW14, втората му за сезона. Остава изпълнител на дузпите на Ковънтри.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/fpl-notes-bruno-haul-mbuemo-back-in-xi-rudoni-still-on-pens"
+   "name": "De Cuyper",
+   "note": "Брайтън има трима играчи с по 4 жълти картона, сред тях и De Cuyper, така че рискува наказание.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
   },
   {
-   "name": "Gibbs-White",
-   "note": "Асистенция при 1:1 с Хъл в средата на миналата седмица – четвърто голово участие в четири поредни кръга.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton"
+   "name": "Tavernier",
+   "note": "Без контузия, но е в зона на риск от наказание заради картони — внимавай в следващите мачове.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
   },
   {
    "name": "Barry",
-   "note": "Асистенция при загубата 1:2 от Вила в средата на миналата седмица, но пропусна два големи шанса. Към 3 декември водеше лигата с 8 големи шанса за 4 кръга.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton"
+   "note": "Мойс го нарича свой титулярен номер 9 в Евертън и хвали головете му; няма проблеми с физическото състояние.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
   }
  ]
 }

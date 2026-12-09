@@ -1,44 +1,29 @@
 {
- "generated": "2026-12-08T19:49:44Z",
+ "generated": "2026-12-09T19:48:55Z",
  "gw": 15,
- "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. В данните на FPL няма отбелязани контузии в отбора ти, а пресконференциите за кръга тепърва предстоят. Основният ход е N.Jackson → Barry: Джаксън редовно е сменян преди края, а Бари получава много големи шансове. Моделът предлага и Dubravka → Tzolakis с хит −4, за около +8.9 точки нето, защото резервният ти вратар не носи нищо. Бруно идва след 16 точки в GW14, но Haaland остава капитан номер едно. Изчакай новините в петък, преди да платиш хита.",
+ "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. Последните новини не показват нови контузии при твоите играчи, така че няма спешни смени. Слабото място е Dubravka на пейката, който не носи точки, и N.Jackson, който е в спад. Моделът вижда смисъл в хит −4: N.Jackson → Barry и Dubravka → Tzolakis (+8.9 нето). Thomas е близо до поевтиняване, ако мислиш да го продаваш.",
  "actions": [
-  "Трансфер: N.Jackson → Barry (+6.0 очаквани точки за 6 кръга) със свободния трансфер.",
-  "По модела и Dubravka → Tzolakis с хит −4: двата хода заедно дават +12.9 брутно, +8.9 нето. Ако не искаш хит, направи само Barry.",
-  "Капитан Haaland (6.4), вицекапитан B.Fernandes (5.4).",
-  "Thomas е близо до поевтиняване (−83%), но не си струва втори хит заради него."
+  "Направи N.Jackson → Barry и Dubravka → Tzolakis с хит −4 (+8.9 нето според модела).",
+  "Капитан: Haaland, вицекапитан: B.Fernandes.",
+  "Ако не искаш хит, направи само N.Jackson → Barry с безплатния трансфер.",
+  "Следи Tavernier — рискува наказание заради картони."
  ],
- "rating_comment": "73/100 за кръга и 72/100 за напред: Haaland, Бруно, Barnes и Hall носят добра основа. Най-много губиш от вратарския пост (Petrović 3.0, Dubravka 0) и от N.Jackson в атака.",
+ "rating_comment": "Оценки 73/72: силни са Haaland, B.Fernandes и защитата на Борнемут и Лийдс. Губиш точки от Dubravka (0 xP) на резервната вратарска позиция и от N.Jackson на пейката.",
  "players": [
   {
-   "name": "B.Fernandes",
-   "note": "16 точки в GW14 срещу Ковънтри с две асистенции и пълни 90 минути. Най-високите очаквани голови участия в мача (1.07), без дузпи.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/fpl-notes-bruno-haul-mbuemo-back-in-xi-rudoni-still-on-pens"
+   "name": "Haaland",
+   "note": "Няма контузия; треньорът отбелязва, че играе много минути и натоварването му личи, но е на линия за мачовете.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
   },
   {
    "name": "Barry",
-   "note": "Асистенция при загубата 1:2 от Вила в средата на миналата седмица, но пропусна два големи шанса. Към 3 декември водеше лигата с 8 големи шанса за 4 кръга.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton"
+   "note": "Мойс го нарича свой титулярен номер 9 в Евертън и хвали головете му; няма проблеми с физическото състояние.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
   },
   {
-   "name": "N.Jackson",
-   "note": "Три удара и отменен гол заради засада срещу Евертън. След паузата за националните отбори е сменян най-късно до 82-рата минута и беше посочен като риск от ротация за GW14.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton"
-  },
-  {
-   "name": "Manzambi",
-   "note": "Три удара срещу Евертън. Играе по 90 минути като титуляр, затова преди GW14 се обсъждаше възможна почивка.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton"
-  },
-  {
-   "name": "Gibbs-White",
-   "note": "Асистенция при 1:1 с Хъл в средата на миналата седмица – четвърто голово участие в четири поредни кръга.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton"
-  },
-  {
-   "name": "Rudoni",
-   "note": "Вкара от дузпа срещу Юнайтед в GW14, втората му за сезона. Остава изпълнител на дузпите на Ковънтри. Вариант за Manzambi (+4.3 за 6 кръга).",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/fpl-notes-bruno-haul-mbuemo-back-in-xi-rudoni-still-on-pens"
+   "name": "Tavernier",
+   "note": "Без контузия, но е в зона на риск от наказание заради картони — внимавай в следващите мачове.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
   }
  ]
 }
