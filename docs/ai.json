@@ -1,29 +1,40 @@
 {
- "generated": "2026-12-09T19:48:55Z",
+ "generated": "2026-12-10T19:50:38Z",
  "gw": 15,
- "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. Последните новини не показват нови контузии при твоите играчи, така че няма спешни смени. Слабото място е Dubravka на пейката, който не носи точки, и N.Jackson, който е в спад. Моделът вижда смисъл в хит −4: N.Jackson → Barry и Dubravka → Tzolakis (+8.9 нето). Thomas е близо до поевтиняване, ако мислиш да го продаваш.",
+ "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. Тази седмица няма сериозни нови контузии при твоите играчи. Най-важното е какво ще правиш с N.Jackson и с Dubravka, който не играе. Моделът препоръчва хит за −4 (N.Jackson → Barry, Dubravka → Tzolakis), който носи около +8.9 точки нето за 6 кръга. Капитан е Haaland. В минилигите си 4-ти и в двете, така че хитът е разумен риск, за да стесниш разликата.",
  "actions": [
-  "Направи N.Jackson → Barry и Dubravka → Tzolakis с хит −4 (+8.9 нето според модела).",
-  "Капитан: Haaland, вицекапитан: B.Fernandes.",
-  "Ако не искаш хит, направи само N.Jackson → Barry с безплатния трансфер.",
-  "Следи Tavernier — рискува наказание заради картони."
+  "Направи N.Jackson → Barry: Jackson поевтинява и има слаб прогнозен актив, а Barry е най-добрата цел (25.0 xP за 6 кръга).",
+  "Вземи и Dubravka → Tzolakis за хит от −4. Нетно печелиш около +8.9 точки за 6 кръга, а резервният вратар вече ще има мачове.",
+  "Капитан: Haaland (6.4 xP). Вицекапитан: B.Fernandes (5.4).",
+  "Thomas скоро ще поевтинее, но е на пейката за 4.0 и не си струва още един хит. Остави го.",
+  "Wirtz → Gibbs-White е силен ход (+5.0), когато имаш свободен трансфер, но не и тази седмица."
  ],
- "rating_comment": "Оценки 73/72: силни са Haaland, B.Fernandes и защитата на Борнемут и Лийдс. Губиш точки от Dubravka (0 xP) на резервната вратарска позиция и от N.Jackson на пейката.",
+ "rating_comment": "Оценките (73 за кръга, 72 за перспективата) идват от силното ядро Haaland, B.Fernandes и защитата на Борнемут. Губиш точки от N.Jackson и Dubravka, който не играе: те са разликата между твоите 57.4 и оптималните 64.3 xP.",
  "players": [
   {
-   "name": "Haaland",
-   "note": "Няма контузия; треньорът отбелязва, че играе много минути и натоварването му личи, но е на линия за мачовете.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
+   "name": "N.Jackson",
+   "note": "Цената му падна на 7.1, защото мениджърите го продават масово. Няма нови новини за контузия.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
   },
   {
-   "name": "Barry",
-   "note": "Мойс го нарича свой титулярен номер 9 в Евертън и хвали головете му; няма проблеми с физическото състояние.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
+   "name": "Wirtz",
+   "note": "Ливърпул е с тежки липси за GW15: Мак Алистър и Баркола са наказани, Гравенберх и Екитике са контузени. Wirtz трябва да играе, но атаката около него е отслабена.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
   },
   {
    "name": "Tavernier",
-   "note": "Без контузия, но е в зона на риск от наказание заради картони — внимавай в следващите мачове.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-gameweek-14-team-news-fridays-live-injury-updates-2"
+   "note": "Scout го отбелязва като близо до наказание за жълти картони. Още един картон може да му струва мач.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
+  },
+  {
+   "name": "Gibbs-White",
+   "note": "Поскъпна до 8.0 на 8 декември и е една от най-купуваните цели. Няма проблеми с форма или здраве.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
+  },
+  {
+   "name": "Calvert-Lewin",
+   "note": "Поскъпна до 6.3 и е сред най-търсените нападатели. Здрав е и е титуляр в Лийдс.",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
   }
  ]
 }
