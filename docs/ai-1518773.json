@@ -1,39 +1,33 @@
 {
- "generated": "2026-12-10T19:50:38Z",
+ "generated": "2026-12-11T19:50:08Z",
  "gw": 15,
- "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. Отборът ти е в отлична форма (85/100) и водиш в EGT Digital 26/27. Няма сериозни нови контузии при твоите играчи, но в Ливърпул има куп липси около Wirtz. Използвай двата свободни трансфера: Wirtz → Gibbs-White и Calvert-Lewin → Barry, около +7.2 точки за 6 кръга. Капитан е Haaland. Помни, че Wildcard изгаря след GW19.",
+ "summary": "Дедлайнът за GW15 е в събота, 12 декември, в 15:30 българско време. Отборът ти е в отлична форма (85/85) и си първи в EGT Digital 26/27. Имаш 2 свободни трансфера и 1.2 в банката – моделът препоръчва Wirtz → Gibbs-White и Calvert-Lewin → Barry за около +7.2 за 6 кръга. Няма свежи контузии при основните ти играчи, но Tavernier и De Cuyper са в списъка с риск от наказание. Wildcard изгаря след GW19, така че планирай кога да го ползваш.",
  "actions": [
-  "Трансфер 1: Wirtz → Gibbs-White (+5.0 за 6 кръга). Имаш 1.2 в банката, така че няма проблем с парите.",
-  "Трансфер 2: Calvert-Lewin → Barry (+2.5). Ако не искаш да се разделяш с Calvert-Lewin, запази трансфера за следващия кръг.",
-  "Капитан: Haaland (6.4 xP). Вицекапитан: B.Fernandes (5.4).",
-  "Wildcard остава неизползван до GW19. Планирай го за кръг със сериозни промени, иначе ще изгори.",
-  "Thomas скоро ще поевтинее, но е на пейката. Не харчи трансфер за него."
+  "Използвай двата свободни трансфера: Wirtz → Gibbs-White и Calvert-Lewin → Barry (около +7.2 за 6 кръга).",
+  "Капитан: Haaland (6.4), вицекапитан: B.Fernandes (5.4).",
+  "Tavernier, Evanilson и Thomas са близо до поевтиняване – ако ще ги продаваш, по-добре преди нощната промяна.",
+  "Wildcard-ът изгаря след GW19 – избери кръг до тогава (например преди празничната поредица)."
  ],
- "rating_comment": "Оценките (85/85) са високи заради Haaland, B.Fernandes и много играчи около 4–5 xP, включително De Cuyper, Rudoni и Barnes. Губиш малко от Wirtz и Calvert-Lewin, които моделът вижда като по-слаби от наличните алтернативи.",
+ "rating_comment": "Оценките 85/85 се дължат на балансиран състав с Haaland, B.Fernandes и силни защитници като De Cuyper и Hall. Малко точки губиш от Wirtz и Calvert-Lewin спрямо по-добрите алтернативи Gibbs-White и Barry.",
  "players": [
   {
-   "name": "Wirtz",
-   "note": "Ливърпул е с тежки липси за GW15: Мак Алистър и Баркола са наказани, Гравенберх и Екитике са контузени. Wirtz трябва да играе, но атаката около него е отслабена.",
+   "name": "Tavernier",
+   "note": "Fantasy Football Scout го води в списъка с играчи под риск от наказание (към 5 декември); без данни за контузия.",
    "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
   },
   {
    "name": "De Cuyper",
-   "note": "Scout го отбелязва като близо до наказание за картони. Риск е да пропусне мач.",
+   "note": "Също е отбелязан в списъка с риск от наказание за картони – внимавай, ако разчиташ на него в следващите кръгове.",
    "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
   },
   {
-   "name": "Silva",
-   "note": "И защитникът на Борнемут е с флаг, че е близо до наказание за жълти картони.",
+   "name": "Haaland",
+   "note": "Няма съобщения за контузия или съмнение преди GW15.",
    "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
   },
   {
-   "name": "Gibbs-White",
-   "note": "Поскъпна до 8.0 на 8 декември. Купувай го преди следващия скок на цената.",
-   "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
-  },
-  {
-   "name": "Calvert-Lewin",
-   "note": "Поскъпна до 6.3 и е в добра форма. Ако го продадеш сега, взимаш по-високата цена.",
+   "name": "Wirtz",
+   "note": "Без новини за контузия; при Liverpool отсъстват/се възстановяват Gakpo и Ekitike, а Van Dijk пропусна тренировка заради натоварване.",
    "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/gakpo-van-dijk-more-latest-fpl-team-news-pre-gameweek-15"
   }
  ]
